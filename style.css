@@ -1,0 +1,180 @@
+/* Paleta de Cores Inspirada em My Little Pony: */
+:root {
+    --roxo-twilight: #A46BBD;
+    --rosa-pinkie: #E880B0;
+    --azul-rainbow: #6BABDA;
+    --amarelo-applejack: #E7D462;
+    --verde-fluttershy: #6BB944;
+    --branco-rarity: #EAEEF0;
+    --fundo-claro: #F5FBFF; /* Céu muito claro */
+    --fundo-escuro: #82589F; /* Roxo escuro para o rodapé */
+}
+
+/* Estilos Globais */
+body {
+    font-family: 'Chewy', cursive; /* Fonte lúdica */
+    margin: 0;
+    padding: 0;
+    background-color: var(--fundo-claro);
+    color: #333;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    text-align: center;
+    color: var(--roxo-twilight);
+    text-shadow: 2px 2px 0px rgba(255, 255, 255, 0.7);
+    margin-bottom: 20px;
+}
+
+/* Cabeçalho */
+.cabecalho {
+    background-color: var(--rosa-pinkie);
+    color: white;
+    padding: 15px 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-bottom: 5px solid var(--roxo-twilight);
+}
+
+.cabecalho h1 {
+    color: white;
+    text-shadow: 2px 2px 0px var(--roxo-twilight);
+}
+
+.cabecalho nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+.cabecalho nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+.cabecalho nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2em;
+    transition: color 0.3s;
+}
+
+.cabecalho nav ul li a:hover {
+    color: var(--amarelo-applejack);
+}
+
+/* Conteúdo Principal */
+.conteudo-principal {
+    padding: 20px;
+}
+
+.secao-heroi {
+    text-align: center;
+    padding: 40px 20px;
+    background-image: linear-gradient(to top right, var(--roxo-twilight), var(--rosa-pinkie));
+    color: white;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.secao-heroi h2, .secao-heroi p {
+    color: white;
+    text-shadow: 1px 1px 2px var(--fundo-escuro);
+}
+
+/* Botão Arco-Íris */
+.botao-arco-iris {
+    background: linear-gradient(to right, #FF0000, #FF7F00, #FFFF00, #00FF00, #0000FF, #4B0082, #9400D3);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-size: 1.3em;
+    cursor: pointer;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.botao-arco-iris:hover {
+    transform: scale(1.05);
+}
+
+.botao-arco-iris:active {
+    opacity: 0.8;
+}
+
+/* Cartões das Pôneis */
+.secao-personagens {
+    margin-bottom: 30px;
+}
+
+.cartoes-pony {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.cartao {
+    background-color: var(--branco-rarity);
+    width: 30%;
+    min-width: 250px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border: 3px solid transparent;
+    transition: border-color 0.3s, transform 0.3s;
+}
+
+/* Usando o atributo data-pony-cor para a cor da borda */
+.cartao:hover {
+    border-color: attr(data-pony-cor, color);
+    transform: translateY(-5px);
+}
+
+.cartao h4 {
+    color: inherit; /* A cor do h4 será definida pelo JS */
+}
+
+/* Galeria - Céu de Equestria */
+.ceu-de-equestria {
+    min-height: 200px;
+    background-color: #6a5acd; /* Um roxo agradável */
+    border-radius: 15px;
+    position: relative;
+    overflow: hidden; /* Garante que as estrelas fiquem dentro */
+}
+
+.nota-js {
+    text-align: center;
+    padding-top: 50px;
+    color: white;
+}
+
+/* Estrela (adicionada pelo JS) */
+.estrela {
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    background-color: white;
+    border-radius: 50%;
+    box-shadow: 0 0 5px white, 0 0 10px var(--amarelo-applejack);
+    animation: brilho 1.5s infinite alternate;
+}
+
+@keyframes brilho {
+    from { opacity: 0.5; }
+    to { opacity: 1; }
+}
+
+/* Rodapé */
+.rodape {
+    background-color: var(--fundo-escuro);
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 20px;
+}
